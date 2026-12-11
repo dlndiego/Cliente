@@ -11,6 +11,7 @@
 - #### [POO](#practica-5-poo)
 - #### [DOM](#practica-6-dom)
 - #### [COOKIES && ASINCROMAS](TEMA1/COOCKIES-ASINCRONAS/index.html)
+- #### [AJAX](2%20EVALUACION/AJAX/index.html)
 
 > [!NOTE]
 >
