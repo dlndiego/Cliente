@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  padding: 24px;
+  text-align: center;
+}
+
+/* Estilo tipo tarjeta para los elementos directos del body */
+body > h1,
+body > img,
+body > p,
+body > br {
+  max-width: 380px;
+  width: 100%;
+}
+
+body > br {
+  display: none; /* Oculta los <br> extra para controlar el espaciado con margin/gap */
+}
+
+body > h1 {
+  background-color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  padding: 24px 24px 12px;
+  border-radius: 16px 16px 0 0;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+}
+
+body > img {
+  background-color: #ffffff;
+  width: 128px;
+  height: 128px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #3b82f6;
+  margin: 8px auto 16px;
+  display: block;
+}
+
+/* Si quieres que el avatar quede integrado dentro de una tarjeta blanca única: */
+body > p {
+  background-color: #ffffff;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #475569;
+  padding: 6px 24px;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+}
+
+body > p:last-of-type {
+  padding-bottom: 24px;
+  border-radius: 0 0 16px 16px;
+}
